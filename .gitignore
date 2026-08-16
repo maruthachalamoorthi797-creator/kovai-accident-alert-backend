@@ -1,0 +1,4 @@
+node_modules/
+accidents.db
+accidents_backup.db
+.env
