@@ -1,7 +1,7 @@
 {
   "name": "kovai-accident-alert-backend",
   "version": "1.0.0",
-  "description": "Kovai Accident Alert backend",
+  "description": "Kovai Accident Alert backend API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
@@ -9,9 +9,10 @@
   "keywords": [
     "coimbatore",
     "accident",
-    "news"
+    "alert",
+    "api"
   ],
-  "author": "",
+  "author": "Maruthachalam",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
